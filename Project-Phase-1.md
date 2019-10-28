@@ -11,59 +11,59 @@ We want to create a platform for graduate and undergraduate students who will ha
 
 1. We have created an angular application with the routing module and also created components.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/1.png)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/1.PNG)
 
 2. Added form validations for login and registration components.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/2.png)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/2.PNG)
 
 3. Added sweet alert to display success and error messages.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/3.png)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/3.PNG)
 
 
 4. Added Routing module and also defined routes.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/4.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/4.PNG)
 
 
 ## Design:
 1. Created Logo for our application using freelogodesign.org.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/1.1.PNG)
 
 2. When the application starts home page will be displayed.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/1.1.PNG)
 
 3. When the user clicks on get started button it will navigate to the login page.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/2.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/LoginForm.PNG)
 
 4. If the user enters the valid details, he will be redirected to the dashboard page.
 
 5. If the user does not have an account, he can register using the register link on the login page. Then the user will be redirected to the registration page.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/3.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/RegistrationForm.PNG)
 
 6. Displayed an alert for wrong login details and also on successful registration.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/4.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/errorValidation.PNG)
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/4.2.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/SuccessValidation.PNG)
 
 7. Displayed error messages for input validations.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/5.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/5.1.PNG)
 
 8. In the dashboard page, a side nav bar and top nav bar will be displayed.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/6.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/6.1.PNG)
 
 ## Project Management:
 Created User stories in Git hub. Used Zen hub for the management of the project.
 
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots/Zenhub.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/Zenhub.PNG)
 
 ## Backend:
 get-google-knowledge-graph :  
