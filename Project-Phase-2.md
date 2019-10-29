@@ -7,7 +7,7 @@
 * User profile settings modification was implemented, the updating is reflected in the Mongo DB.
 * Weekly schedule can be added to the syllabus component.
 ## Implementation:
-     In the previous increment, we have done login and registration components with respective validations and alert messages. In this increment, we have implemented the following features.
+In the previous increment, we have done login and registration components with respective validations and alert messages. In this increment, we have implemented the following features.
 
 1. We have created a sidebar and navbar component in the components module.
 ![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.PNG)
