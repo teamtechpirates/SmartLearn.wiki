@@ -43,7 +43,7 @@ In the previous increment, we have done login and registration components with r
 ## Design:
 1. Created Logo for our application using freelogodesign.org.
 2. When the application starts Launch page will be displayed.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_1/1.1.PNG)
 
 3. When the user clicks on get started button it will navigate to the login page.
 ![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/LoginForm.PNG)
@@ -55,32 +55,34 @@ In the previous increment, we have done login and registration components with r
 ![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/LoginscuccessValidation.PNG)
 
 6. All the user credential details are stored in the User collection in MongoDB.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/DBusersList.PNG)
 
 7. When User created an account by registration. The details are stored in the Mongo DB.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/DBUserAdded.PNG)
 
 8. Users can see and edit his profile details using the settings tab in the profile dropdown.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/profile.PNG)
 
 9. Updated profile details are reflected immediately on the profile page.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/updatedProfile.PNG)
 
 10. After successful updating, an alert with a success message is popped out.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/updatePopup.png)
+
+11. The updated details are refreshed with the user’s Db account.
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/UpdatedDatabase.PNG)
 
 12. Video tutorial component is implemented with the search bar.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/1.1.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/videoTutorials.PNG)
 
 13. In the Video tutorials tab, the Auto suggestions are populated, with a click on the search bar.
-
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/AutoSugessions.PNG)
 
 14. After a valid search, it displays the top 10 videos of the related search.
-
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/DisplayvideoResults.PNG)
 
 15. Syllabus component UI with schedule updating is implemented. Here user can add a new week and delete a week.
-
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/SyllabusComponent.PNG)
 
 ## References:
 * https://www.w3schools.com/
