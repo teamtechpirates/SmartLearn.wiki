@@ -52,7 +52,7 @@ In the previous increment, we have done login and registration components with r
 ![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/LoginErrorValidation.PNG)
 
 5. When the user registered successfully, the Login Success popup msg is alerted.
-![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/LoginscuccessValidation.PNG)
+![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/LoginsuccessValidation.PNG)
 
 6. All the user credential details are stored in the User collection in MongoDB.
 ![](https://github.com/teamtechpirates/SmartLearn/blob/master/screenshots_2/DBusersList.PNG)
