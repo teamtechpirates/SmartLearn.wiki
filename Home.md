@@ -1,9 +1,9 @@
 # Team Members
 1. Bhavya Sri Sirasanagandla <br>
    Contribution: 25%
-1. Manideep Nadimpelli <br>
+2. Manideep Nadimpelli <br>
    Contribution: 25%
-1. Raj Marri <br>
+3. Sai Harsha Maddula<br>
    Contribution: 25%
-1. Sai Harsha Maddula<br>
+4. Raj Marri <br>
    Contribution: 25%
