@@ -1,14 +1,14 @@
-Features:
-•	Created an animated launch page for the website.
-•	It leads to Login and Registration components with all the functionalities.
-•	The User Details were stored in the Mongo Database.
-•	Added validation messages to display any input validation errors. Used alert messages to display errors.
-•	Created dashboard page with search bar, which retrieves the top 10 videos of the related search.
-•	User profile settings modification was implemented, the updating is reflected in the Mongo DB.
-•	Weekly schedule can be added to the syllabus component.
-•	Implemented the reflection of syllabus update into the dashboard and the Database of user.
-•	Implemented Notification Mail for the new registerd user
-•	Results of registered course are gathered and populated on the Dashboard using the Google Knowledge Graph.
+## Features:
+* Created an animated launch page for the website.
+* It leads to Login and Registration components with all the functionalities.
+* The User Details were stored in the Mongo Database.
+* Added validation messages to display any input validation errors. Used alert messages to display errors.
+* Created dashboard page with search bar, which retrieves the top 10 videos of the related search.
+* User profile settings modification was implemented, the updating is reflected in the Mongo DB.
+* Weekly schedule can be added to the syllabus component.
+* Implemented the reflection of syllabus update into the dashboard and the Database of user.
+* Implemented Notification Mail for the new registerd user
+* Results of registered course are gathered and populated on the Dashboard using the Google Knowledge Graph.
 
 Implementation:
 In the previous increment, we have done login and registration components with respective validations and alert messages. In this increment, we have implemented the following features.
